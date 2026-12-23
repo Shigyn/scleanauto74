@@ -15,14 +15,14 @@
 <nav aria-label="Menu"><a href="interieur.html">Intérieur</a><a href="exterieur.html">Extérieur</a><a href="formules.html">Formules</a><a href="contact.html" aria-current="page">Contact</a></nav>
 <a class="btn petit" href="contact.html">Prendre rendez-vous</a></header>
 <main>
-<section class="contact"><div class="mots"><p class="sur">Contact</p><h1>Quelle voiture, et pour quand ?</h1>
+<section class="contact"><div class="mots"><p class="sur">Contact</p><h1>Demande de rendez-vous.</h1>
 <form id="form"><label>Votre nom<input name="nom" required autocomplete="name"></label><label>Téléphone<input name="tel" type="tel" required autocomplete="tel"></label>
 <label>Véhicule<input name="auto" placeholder="Marque et modèle"></label><label>Formule<select name="formule" id="formule"><option>Intérieur</option><option>Extérieur</option><option>Complet</option><option>Je ne sais pas encore</option></select></label>
-<label class="plein">Ce qui vous gêne<textarea name="msg" rows="4" placeholder="Taches sur la banquette, poils de chien, rayures…"></textarea></label>
+<label class="plein">État du véhicule<textarea name="msg" rows="4" placeholder="Taches, micro-rayures, odeurs, phares ternis…"></textarea></label>
 <button class="btn" type="submit">Envoyer ma demande</button><p id="merci" role="status" hidden>Ceci est un aperçu : sur le vrai site, la demande vous arrive directement.</p></form></div>
 <div class="cote"><figure class="ph "><img src="photos/lac-1400.webp" srcset="photos/lac-720.webp 720w, photos/lac-1400.webp 1400w" sizes="(max-width:860px) 100vw, 50vw" alt="Le lac d’Annecy et ses montagnes"><span class="ex">Photo d’exemple</span></figure><dl><div><dt>Téléphone</dt><dd>Votre numéro ici</dd></div><div><dt>Adresse</dt><dd>Annecy (74), votre adresse ici</dd></div><div><dt>Horaires</dt><dd>Sur rendez-vous, vos horaires ici</dd></div></dl></div></section>
 </main>
-<footer class="pied"><div><strong>Scleanauto74</strong><br>Nettoyage et soin automobile<br>Annecy (74)</div>
+<footer class="pied"><div><strong>Scleanauto74</strong><br>Detailing et nettoyage automobile<br>Annecy (74)</div>
 <div class="liens"><a href="interieur.html">Intérieur</a><a href="exterieur.html">Extérieur</a><a href="formules.html">Formules</a><a href="contact.html">Contact</a></div>
 <p class="apercu">Aperçu de site : les textes et les formules sont des exemples, à remplacer par les vôtres.</p></footer>
 <script>var f=new URLSearchParams(location.search).get('formule'),s=document.getElementById('formule');if(f)[].forEach.call(s.options,function(o){if(o.text===f)s.value=f});
